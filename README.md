@@ -2,7 +2,7 @@
 
 ###
 
-<p data-importer="text" align="left">Me chamo Alberto Mario e sou estudante de Ciência da Computação no UNIPÊ, atualmente no 2º período, com foco em me tornar Desenvolvedor Full Stack.<br><br>Tenho conhecimentos iniciais em Python, C, HTML e CSS e experiência como freelancer de Design Digital, área que desenvolveu minha criatividade e atenção aos detalhes.<br><br>Atualmente, busco evoluir minhas habilidades em programação, desenvolvimento web e criação de projetos práticos, sempre buscando aprender novas tecnologias.</p>
+<p data-importer="text" align="left">Me chamo Alberto Mario e sou estudante de Ciência da Computação no UNIPÊ, com foco em me tornar Desenvolvedor Full Stack.<br><br>Tenho conhecimentos iniciais em Python, C, HTML e CSS e experiência como freelancer de Design Digital, área que desenvolveu minha criatividade e atenção aos detalhes.<br><br>Atualmente, busco evoluir minhas habilidades em programação, desenvolvimento web e criação de projetos práticos, sempre buscando aprender novas tecnologias.</p>
 
 ###
 
